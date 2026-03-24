@@ -1,0 +1,20 @@
+app/bakery/page.tsx(11,50): error TS2322: Type '{ text: string; icon: string; className: string; }' is not assignable to type 'IntrinsicAttributes & SectionLabelProps'.
+  Property 'className' does not exist on type 'IntrinsicAttributes & SectionLabelProps'.
+app/cake/page.tsx(8,38): error TS2367: This comparison appears to be unintentional because the types 'Category' and '"cake"' have no overlap.
+app/cake/page.tsx(23,54): error TS2322: Type '{ text: string; icon: string; className: string; }' is not assignable to type 'IntrinsicAttributes & SectionLabelProps'.
+  Property 'className' does not exist on type 'IntrinsicAttributes & SectionLabelProps'.
+app/cookies/page.tsx(8,40): error TS2367: This comparison appears to be unintentional because the types 'Category' and '"cookie"' have no overlap.
+app/cookies/page.tsx(23,56): error TS2322: Type '{ text: string; icon: string; className: string; }' is not assignable to type 'IntrinsicAttributes & SectionLabelProps'.
+  Property 'className' does not exist on type 'IntrinsicAttributes & SectionLabelProps'.
+app/gallery/page.tsx(13,50): error TS2322: Type '{ text: string; icon: string; className: string; }' is not assignable to type 'IntrinsicAttributes & SectionLabelProps'.
+  Property 'className' does not exist on type 'IntrinsicAttributes & SectionLabelProps'.
+app/gallery/page.tsx(30,31): error TS2339: Property 'likes' does not exist on type 'InstagramPost'.
+app/gallery/page.tsx(35,29): error TS2339: Property 'likes' does not exist on type 'InstagramPost'.
+app/menu/page.tsx(7,39): error TS2367: This comparison appears to be unintentional because the types 'Category' and '"bread"' have no overlap.
+app/menu/page.tsx(8,41): error TS2367: This comparison appears to be unintentional because the types 'Category' and '"pastry"' have no overlap.
+app/menu/page.tsx(9,44): error TS2367: This comparison appears to be unintentional because the types 'Category' and '"cake"' have no overlap.
+app/menu/page.tsx(9,69): error TS2367: This comparison appears to be unintentional because the types 'Category' and '"cookie"' have no overlap.
+app/menu/page.tsx(14,56): error TS2322: Type '{ text: string; icon: string; className: string; }' is not assignable to type 'IntrinsicAttributes & SectionLabelProps'.
+  Property 'className' does not exist on type 'IntrinsicAttributes & SectionLabelProps'.
+app/order/page.tsx(10,52): error TS2322: Type '{ text: string; icon: string; className: string; }' is not assignable to type 'IntrinsicAttributes & SectionLabelProps'.
+  Property 'className' does not exist on type 'IntrinsicAttributes & SectionLabelProps'.
